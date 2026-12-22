@@ -429,3 +429,19 @@ input:focus, textarea:focus, select:focus { border-color: var(--teal-bright); bo
     white-space: normal;
   }
 }
+
+/* Show the full profile photo without cropping the person */
+.hero-photo {
+  aspect-ratio: auto;
+  height: auto;
+  max-height: 72vh;
+  object-fit: contain;
+  object-position: center;
+  background: linear-gradient(160deg, #102a47, #071426);
+}
+@media (max-width: 820px) {
+  .hero-photo {
+    aspect-ratio: auto;
+    max-height: none;
+  }
+}
