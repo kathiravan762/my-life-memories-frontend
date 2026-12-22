@@ -1,46 +1,36 @@
-# 📸 My Life Memories — Frontend
+# Kathiravan S — Portfolio
 
-The **React frontend** of *My Life Memories*, a full-stack web application for saving and sharing life's special moments as memories with photos.
+React portfolio for Kathiravan S, a Java Full Stack and React developer based in Chennai, Tamil Nadu.
 
-The backend API for this project lives here: [My Life Memories — Backend](https://github.com/kathiravan762/githubsuri)
+## Features
 
-## ✨ Features
+- Projects, skills, education, internship and training sections
+- Live gallery powered by the existing Node.js / Express / MongoDB backend
+- Admin panel at `#admin`
+  - Login with the existing admin secret
+  - Post one or multiple images, with separate title, date, location, mood, tags, description and AI caption for each image
+  - Manage or delete published posts
+  - Edit profile name, tagline, bio and profile photo
 
-- Create and browse personal memories with photos
-- Drag-and-drop photo uploads (React Dropzone)
-- Smooth page animations (Framer Motion)
-- Toast notifications and celebration confetti effects
-- Client-side routing with React Router
-- API communication with Axios
+## Backend
 
-## 🛠️ Tech Stack
+The frontend uses `REACT_APP_API_URL` when set, and otherwise defaults to:
 
-- React 18
-- React Router DOM 6
-- Axios
-- Framer Motion
-- React Dropzone
-- React Hot Toast
-- date-fns
+```text
+https://githubsuri.onrender.com
+```
 
-## 🚀 Run Locally
+Backend repository: https://github.com/kathiravan762/githubsuri
+
+## Run locally
 
 ```bash
-git clone https://github.com/kathiravan762/my-life-memories-frontend.git
-cd my-life-memories-frontend
 npm install
 npm start
 ```
 
-The app runs at http://localhost:3000. Make sure the backend API is running and configured for the frontend to connect to.
-
-## 📦 Production Build
+## Build
 
 ```bash
 npm run build
 ```
-
-## 👨‍💻 Author
-
-**Kathiravan S** — Java Full Stack Developer | React Developer
-GitHub: [github.com/kathiravan762](https://github.com/kathiravan762)
