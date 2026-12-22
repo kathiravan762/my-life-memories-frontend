@@ -413,3 +413,19 @@ input:focus, textarea:focus, select:focus { border-color: var(--teal-bright); bo
   .button { transition: none; }
   .skeleton { animation: none; }
 }
+
+/* Keep all three admin tabs visible on mobile */
+@media (max-width: 820px) {
+  .tabs {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    overflow: visible;
+  }
+  .tabs button {
+    min-width: 0;
+    padding: 10px 6px;
+    font-size: .86rem;
+    line-height: 1.25;
+    white-space: normal;
+  }
+}
