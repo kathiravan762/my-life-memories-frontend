@@ -187,7 +187,7 @@ export default function App() {
               </div>
             </div>
             <div className="hero-photo-wrap">
-              <img className="hero-photo" src={profilePhoto} alt="Kathiravan S" />
+              <img className="hero-photo" src={optimizedImage(profilePhoto, 900)} alt="Kathiravan S" loading="eager" decoding="async" />
               <div className="photo-card">
                 <strong>Currently building</strong>
                 <span>FoodKart · Spring Boot + React + MySQL</span>
@@ -275,7 +275,7 @@ export default function App() {
               <div className="gallery-grid">
                 {memories.map((memory) => (
                   <article className="memory-card" key={memory._id}>
-                    <img src={memory.photoUrl} alt={memory.title || 'Gallery post'} loading="lazy" />
+                    <img src={optimizedImage(memory.photoUrl, 800)} alt={memory.title || 'Gallery post'} loading="lazy" decoding="async" />
                     <div className="memory-body">
                       <div className="memory-meta">
                         <span>{formatDate(memory.date)}</span>
@@ -679,7 +679,7 @@ function AdminPanel({ profile, memories, onBack, onChanged, setNotice }) {
             <div className="manage-list">
               {memories.map((memory) => (
                 <article key={memory._id}>
-                  <img src={memory.photoUrl} alt={memory.title} />
+                  <img src={optimizedImage(memory.photoUrl, 400)} alt={memory.title} loading="lazy" decoding="async" />
                   <div>
                     <strong>{memory.title}</strong>
                     <span>{formatDate(memory.date)}{memory.location ? ` · ${memory.location}` : ''}</span>
