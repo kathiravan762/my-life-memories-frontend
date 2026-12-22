@@ -2,6 +2,11 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 
 const API_URL = (process.env.REACT_APP_API_URL || 'https://githubsuri.onrender.com').replace(/\/$/, '');
 
+const optimizedImage = (url, width = 900) => {
+  if (!url || !url.includes('res.cloudinary.com') || !url.includes('/upload/')) return url;
+  return url.replace('/upload/', `/upload/f_auto,q_auto,w_${width},c_limit/`);
+};
+
 const projects = [
   {
     title: 'FoodKart',
